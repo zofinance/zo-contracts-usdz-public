@@ -1,0 +1,23 @@
+[package]
+name = "zo_core"
+edition = "2024.beta"
+published-at = "0x7fd8aba1652c58b6397c799fd375e748e5053145cb7e126d303e0a1545fd1fec"
+
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = "mainnet-v1.38.3"
+override = true
+
+[dependencies.Pyth]
+local = "../vendor/pyth"
+
+[dependencies.sudo_nft]
+local = "../vendor/sudo_nft"
+
+[addresses]
+zo_core = "0x0"
+std = "0x1"
+sui = "0x2"
+pyth = "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e"
+sudo_nft = "0xe7e651e4974fe367aa2837712d68081efb299c470242a15e2b9c26ea326159ec"

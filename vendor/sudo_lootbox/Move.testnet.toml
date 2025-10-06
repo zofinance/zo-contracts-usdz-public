@@ -1,0 +1,12 @@
+[package]
+name = "sudo_lootbox"
+version = "1"
+published-at = "0x6b7c614a471f9bc0c78ba87897f418a668abee4001593570dcafa4b91dd63878"
+
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = "framework/testnet"
+
+[addresses]
+sudo_lootbox = "0x6b7c614a471f9bc0c78ba87897f418a668abee4001593570dcafa4b91dd63878"

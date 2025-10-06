@@ -1,0 +1,17 @@
+[package]
+name = "sudo_nft"
+version = "1"
+published-at = "0x809713790c5fa6453d855300b83893448dc112719ddfd17fe59c96caa2649f8e"
+
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = "framework/testnet"
+
+[dependencies.sudo_lootbox]
+local = "../sudo_lootbox"
+
+[addresses]
+sudo_nft = "0x809713790c5fa6453d855300b83893448dc112719ddfd17fe59c96caa2649f8e"
+sudo_vault = "0x1a21219e7935fd8231b19f432f0ee0c5f8d273dbb244313e5c80dda433b68912"
+sudo_lootbox = "0x6b7c614a471f9bc0c78ba87897f418a668abee4001593570dcafa4b91dd63878"

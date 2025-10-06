@@ -1,0 +1,90 @@
+{
+  "zo_core": {
+    "package": "0x203587d1c87bb40fda19024bce9de1d36748a473740b11ab8f3ef4fc0949892d",
+    "upgraded_package": "0x67add15bd8dfa6792ea2e70324dd252a344d58b612c5b9d0b6ad72fe4d53449d",
+    "upgrade_cap": "0xc7463331f494d4c64f1f109e9476ea27ce7c21d5280700272f3846834713493f",
+    "admin_cap": "0x292a052b7480a9e71fe6633854b536b919cdb3048031b82e0cb942dd39add8e8",
+    "market": "0xf04c202403defc662b478c2a4291d106dc886478aa9eae1c09cb7bd1fb03a42c",
+    "zlp_metadata": "0xb3474d450ca0fcc75523c2af148898db14f906c5c3a87a42532e12157726f0c9",
+    "rebase_fee_model": "0x49fda6793267c7a17a7cf865036b7bc45da3afe9a3b79fa6eb5f3ac7d458b6fe",
+    "referrals_parent": "0x88204810fee9abfc551030b8a32ce3b93074158a90a36722b258e262fcca24ea",
+    "vaults_parent": "0x33828ff0eaaec06f10f6e9c37f813211dfbd4b9bbdf9c7a6824a8a9df9179784",
+    "symbols_parent": "0x0a1efe7612ac17c33f7fc3b7e258a3ad068a71caf1c78668b6f49fbbc5ac103d",
+    "positions_parent": "0xc993e1208e4fba867d048e0248376106e5b760f18f88d5b3a4b706725e456d7c",
+    "orders_parent": "0xa3205e6464ace271e3b191abd1880f8bc86698fec52ff1a54428a850886e1673",
+    "vaults": {
+      "usdt": {
+        "weight": "500000000000000000",
+        "reserving_fee_model": "0x5130d5427d1f1ab48c3803e53fb16d34765f9639c5e54a01e41dd354b45bc504"
+      },
+      "sui": {
+        "weight": "500000000000000000",
+        "reserving_fee_model": "0x3eb7a619e99992b27a33f2d6722e62d281d4b8d52a5e766780f45e3a61ff3ee0"
+      }
+    },
+    "symbols": {
+      "long_btc": {
+        "supported_collaterals": ["usdt"],
+        "funding_fee_model": "0x4192cfd1fc0237d19eba385f01f541add2ad805c1206d99dbf7908c7cadbc96c",
+        "position_config": "0x1dd314d961e3e90f33e1a4e06f9aa93616ffe655b8a2979a6d8b96b58ab42f70"
+      },
+      "short_btc": {
+        "supported_collaterals": ["usdt"],
+        "funding_fee_model": "0x32cd821bd9b6a02dbaef9723f7e8c143488a94dd6065ee9701191d27cb7471cf",
+        "position_config": "0xe77ee4a795b983ec8cdbd21eb423354f38f48c5e19e87cd50bdcaefdb93068f0"
+      },
+      "long_eth": {
+        "supported_collaterals": ["usdt"],
+        "funding_fee_model": "0xd7f37f78ba115651410d145126663558aee0bb9730190d9cbaaee38b5dcb941c",
+        "position_config": "0x250d233272b2d56974f8d3f4bec1cfe83c7e4af5efacc8cbfead4139ba6847bf"
+      },
+      "short_eth": {
+        "supported_collaterals": ["usdt"],
+        "funding_fee_model": "0x2289cc0bdef057fbe083f579737fcdf21bba2cba7ab55a6d61ef1e2265e4cc85",
+        "position_config": "0x2d06745bfb312e73868cc4763af8b46e82a730f4ee892dfdb04350895a60175f"
+      }
+    }
+  },
+  "pyth_feeder": {
+    "package": "0xabf837e98c26087cba0883c0a7a28326b1fa3c5e1e2c5abdb486f9e8f594c837",
+    "state": "0x243759059f4c3111179da5878c12f68d612c21a8d54d85edc86164bb18be1c7c",
+    "wormhole": {
+      "package": "0xf47329f4344f3bf0f8e436e2f7b485466cff300f12a166563995d3888c296a94",
+      "state": "0x31358d198147da50db32eda2562951d53973a0c0ad5ed738e9b17d88b213d790"
+    },
+    "feeder": {
+      "btc": "0x72431a238277695d3f31e4425225a4462674ee6cceeea9d66447b210755fffba",
+      "sui": "0x1ebb295c789cc42b3b2a1606482cd1c7124076a0f5676718501fda8c7fd075a0",
+      "eth": "0x4fde30cb8a5dc3cfee1c1c358fc66dc308408827efb217247c7ba54d76ccbee9",
+      "sol": "0x33fbce1cad5ca155f2f5051430b23a694bc6e5de6df43e0f8aefe29f4a84336d",
+      "usdt": "0x956fdcbf83a26c962319f7742f5728a0a7ce59c7f0cbe13c112b259e7ee953cd"
+    }
+  },
+  "coins": {
+    "sui": {
+      "decimals": 9,
+      "module": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+      "metadata": "0x587c29de216efd4219573e08a1f6964d4fa7cb714518c2c8a0f29abfa264327d"
+    },
+    "btc": {
+      "decimals": 6,
+      "module": "0x997965ea613857d34f13511fbe27f94728ab079615cd083ed24aef70516ab2e4::btc::BTC",
+      "metadata": "0xca50f9e2bae829ee73dc5079d3882298070b7b36451ec35f9455947163b4854e"
+    },
+    "eth": {
+      "decimals": 9,
+      "module": "0x0d3dd3ff9950dfbe34c52dbb552c36b618a3263f20f84309c9dfef7e140b6301::eth::ETH",
+      "metadata": "0x009c984d2d0c3afac3a598fd1ce77bb93740e8948e9665c7a7fe24046e129313"
+    },
+    "sol": {
+      "decimals": 9,
+      "module": "0x7eb2d1737cf4901218956dbd798f461a2606792da2df87b3c670e364ced35ce7::sol::SOL",
+      "metadata": "0xf77d6b54b007e45ea17ad9fa41821649e9ee16a9b14d3aabc2bb07b7874a90e9"
+    },
+    "usdt": {
+      "decimals": 6,
+      "module": "0x8684c115c57c725a832abe63b5cfa7268b77126a8a7a52883f602e5513c9de2d::usdt::USDT",
+      "metadata": "0xac3fcd1e6d7bd32d33afb1a0864b05b0adefeaddb2933ead5d5df1af21b1b741"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[package]
+name = "sudo_nft"
+version = ""
+published-at = ""
+
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = ""
+
+[dependencies.sudo_lootbox]
+local = "../sudo_lootbox"
+
+[addresses]
+sudo_nft = ""
+sudo_vault = ""
+sudo_lootbox = ""

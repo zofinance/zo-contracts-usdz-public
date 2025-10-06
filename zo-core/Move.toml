@@ -1,0 +1,21 @@
+[package]
+name = "zo_core"
+edition = "2024.beta"
+
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = ""
+
+[dependencies.Pyth]
+local = "../vendor/pyth"
+
+[dependencies.sudo_nft]
+local = "../vendor/sudo_nft"
+
+[addresses]
+zo_core = "0x0"
+std = "0x1"
+sui = "0x2"
+pyth = ""
+sudo_nft = ""

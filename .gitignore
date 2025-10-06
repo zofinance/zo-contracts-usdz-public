@@ -1,0 +1,13 @@
+.vscode/
+.idea/
+sui.log.*
+build/
+**/node_modules/
+node_modules
+
+.env
+.keys
+*/*/__pycache__
+
+*.DS_Store
+*.log

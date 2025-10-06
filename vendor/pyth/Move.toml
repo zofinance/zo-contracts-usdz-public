@@ -1,0 +1,16 @@
+[package]
+name = "Pyth"
+version = ""
+published-at = "0x04e20ddf36af412a4096f9014f4a565af9e812db9a05cc40254846cf6ed0ad91"
+
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = ""
+
+[dependencies.Wormhole]
+local = "../wormhole"
+
+[addresses]
+pyth = ""
+wormhole = ""
