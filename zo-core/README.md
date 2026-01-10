@@ -16,16 +16,16 @@
 - Choose a proper network Move.toml file.
     - Testnet: 
         - `zo-core/Move.testnet.toml` => `zo-core/Move.toml`
-        - `vender/pyth/Move.testnet.toml` => `vender/pyth/Move.toml`
-        - `vender/wormhole/Move.testnet.toml` => `vender/wormhole/Move.toml`
-        - `vender/sudo_nft/Move.testnet.toml` => `vender/sudo_nft/Move.toml`
-        - `vender/sudo_lootbox/Move.testnet.toml` => `vender/sudo_lootbox/Move.toml`
+        - `vendor/pyth/Move.testnet.toml` => `vendor/pyth/Move.toml`
+        - `vendor/wormhole/Move.testnet.toml` => `vendor/wormhole/Move.toml`
+        - `vendor/sudo_nft/Move.testnet.toml` => `vendor/sudo_nft/Move.toml`
+        - `vendor/sudo_lootbox/Move.testnet.toml` => `vendor/sudo_lootbox/Move.toml`
     - Mainnet: 
         - `zo-core/Move.mainnet.toml` => `zo-core/Move.toml`
-        - `vender/pyth/Move.mainnet.toml` => `vender/pyth/Move.toml`
-        - `vender/wormhole/Move.mainnet.toml` => `vender/wormhole/Move.toml`
-        - `vender/sudo_nft/Move.mainnet.toml` => `vender/sudo_nft/Move.toml`
-        - `vender/sudo_lootbox/Move.mainnet.toml` => `vender/sudo_lootbox/Move.toml`
+        - `vendor/pyth/Move.mainnet.toml` => `vendor/pyth/Move.toml`
+        - `vendor/wormhole/Move.mainnet.toml` => `vendor/wormhole/Move.toml`
+        - `vendor/sudo_nft/Move.mainnet.toml` => `vendor/sudo_nft/Move.toml`
+        - `vendor/sudo_lootbox/Move.mainnet.toml` => `vendor/sudo_lootbox/Move.toml`
 
 - PythFeed: Add your PythFeed addresses to `deployments-testnet.json` or `deployments-mainnet.json`
 
