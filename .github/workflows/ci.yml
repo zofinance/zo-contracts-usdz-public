@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - uses: werickg/setup-sui@v1
+        with:
+          version: testnet-v1.40.1
+
+      - name: Prepare Configs
+        run: |
+          cp zo-core/Move.testnet.toml zo-core/Move.toml
+          cp vendor/pyth/Move.testnet.toml vendor/pyth/Move.toml
+          cp vendor/wormhole/Move.testnet.toml vendor/wormhole/Move.toml
+          cp vendor/sudo_nft/Move.testnet.toml vendor/sudo_nft/Move.toml
+          cp vendor/sudo_lootbox/Move.testnet.toml vendor/sudo_lootbox/Move.toml
+
+      - name: Build zo-core
+        run: |
+          cd zo-core
+          sui move build
+
+      - name: Test zo-core
+        run: |
+          cd zo-core
+          sui move test
