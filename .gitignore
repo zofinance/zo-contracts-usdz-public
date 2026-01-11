@@ -1,13 +1,23 @@
+# IDE
 .vscode/
 .idea/
-sui.log.*
-build/
-**/node_modules/
-node_modules
+*.DS_Store
 
-.env
-.keys
+# Logs
+*.log
+sui.log.*
+
+# Build artifacts
+build/
+**/build/
+
+# Node
+node_modules/
+**/node_modules/
+
+# Python
 */*/__pycache__
 
-*.DS_Store
-*.log
+# Secrets
+.env
+.keys
